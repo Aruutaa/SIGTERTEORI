@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resources — Safe Zone System</title>
+  <meta name="description" content="Mental Health Safe Zone System — WebGIS Smart City berbasis kesehatan mental dan geospasial.">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  
+</head>
+<body>
+<header class="site-header">
+  <div class="container-wide nav">
+    <a class="brand" href="index.html" aria-label="Mental Health Safe Zone Home">
+      <span class="brand-mark"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M31.8 7.2c9.2 0 16.7 7.5 16.7 16.7 0 12.3-16.7 32.8-16.7 32.8S15.1 36.2 15.1 23.9c0-9.2 7.5-16.7 16.7-16.7Z" fill="white"/><path d="M24 24.5c3.2-6.5 13.4-6.5 16.5 0 2.9 6-1.7 12.9-8.3 12.9S21.1 30.5 24 24.5Z" fill="#07070a"/></svg></span>
+      <span>Safe Zone<br>System</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="map.html">WebGIS</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="data.html">Data</a>
+      <a href="methodology.html">Metode</a>
+      <a href="resources.html">Resources</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn small dark keep" href="map.html">Launch Map</a>
+      <button class="mobile-menu" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="page-hero"><div class="container page-title"><span class="breadcrumb">Mental Health Resources</span><h1>Panduan ringan untuk pengguna baru.</h1><p>Halaman ini dibuat agar website tidak hanya menjadi peta, tetapi juga membantu pengguna memahami kapan harus mencari ruang tenang, support system, atau bantuan profesional.</p></div></section>
+  <section class="section"><div class="container self-check">
+    <form class="card" id="selfCheckForm"><span class="eyebrow">Self-check ringan</span><h2 style="letter-spacing:-.05em">Emotional load check</h2><p class="muted">Ini bukan alat diagnosis. Gunakan hanya sebagai refleksi awal sebelum memilih safe zone atau mencari dukungan.</p>
+      <div class="slider-row"><label for="stress">Stres <span data-output="stress">5</span></label><input id="stress" type="range" min="0" max="10" value="5"></div>
+      <div class="slider-row"><label for="anxiety">Cemas <span data-output="anxiety">5</span></label><input id="anxiety" type="range" min="0" max="10" value="5"></div>
+      <div class="slider-row"><label for="fatigue">Lelah mental <span data-output="fatigue">5</span></label><input id="fatigue" type="range" min="0" max="10" value="5"></div>
+      <div class="slider-row"><label for="overload">Overload sosial <span data-output="overload">5</span></label><input id="overload" type="range" min="0" max="10" value="5"></div>
+    </form>
+    <aside class="result-box"><span class="pill dot">Result</span><h3><span id="checkScore">0</span>/100 — <span id="checkLabel">Sedang</span></h3><p id="checkRecommendation" style="line-height:1.7;color:rgba(255,255,255,.74)"></p><a class="btn color" href="map.html" style="margin-top:18px">Cari safe zone di peta</a></aside>
+  </div></section>
+  <section class="section tight"><div class="container"><div class="section-head"><div><span class="eyebrow">Recovery guide</span><h2>Micro recovery 5–30 menit.</h2></div><p>Konten ini membuat website lebih manusiawi dan mudah dipakai oleh pengguna baru.</p></div><div class="resource-grid">
+    <article class="resource-card"><div class="card-icon">🌬️</div><h3>2-minute breathing</h3><p>Tarik napas 4 hitungan, tahan 2 hitungan, keluarkan 6 hitungan. Ulangi 5–8 kali di ruang yang aman.</p></article>
+    <article class="resource-card"><div class="card-icon">🚶</div><h3>Recovery walk</h3><p>Gunakan peta untuk menuju RTH terdekat. Fokus pada langkah, suara sekitar, dan ritme napas.</p></article>
+    <article class="resource-card"><div class="card-icon">📵</div><h3>Low stimulus break</h3><p>Kurangi layar dan notifikasi selama 10–15 menit. Cari tempat dengan keramaian lebih rendah.</p></article>
+    <article class="resource-card"><div class="card-icon">🫂</div><h3>Support system</h3><p>Hubungi teman, keluarga, dosen wali, atau komunitas pendukung bila tekanan mulai terasa berat.</p></article>
+    <article class="resource-card"><div class="card-icon">🏥</div><h3>Professional help</h3><p>Jika gejala mengganggu aktivitas harian atau muncul risiko menyakiti diri, cari bantuan profesional secepatnya.</p></article>
+    <article class="resource-card"><div class="card-icon">🧭</div><h3>Safe route</h3><p>Gunakan fitur “safe zone terdekat” untuk mencari lokasi pemulihan yang paling mungkin dijangkau.</p></article>
+  </div></div></section>
+  <section class="section tight"><div class="container"><div class="warning"><strong>Jika kondisi darurat:</strong> jangan bergantung pada website prototype. Hubungi layanan darurat setempat, fasilitas kesehatan terdekat, atau orang terpercaya yang bisa mendampingi secara langsung.</div></div></section>
+</main>
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>Mental Health Safe Zone System</h3>
+      <p>Prototype WebGIS untuk memetakan zona stres, ruang pemulihan emosi, fasilitas konseling, ruang terbuka hijau, dan layer pendukung Smart City berbasis kesehatan mental.</p>
+    </div>
+    <div><h3>Explore</h3><a href="map.html">Interactive Map</a><a href="dashboard.html">Dashboard</a><a href="data.html">Dataset</a></div>
+    <div><h3>Project</h3><a href="methodology.html">Metodologi</a><a href="resources.html">Mental Health Resources</a><a href="about.html">Tentang Tim</a></div>
+    <div><h3>Disclaimer</h3><p>Website ini adalah prototype akademik. Data perlu validasi lapangan sebelum digunakan sebagai layanan publik riil.</p></div>
+  </div>
+  <div class="container footer-bottom"><span>© 2026 Safe Zone System Prototype</span><span>Built for GitHub Pages • Leaflet • Chart.js</span></div>
+</footer><div class="noise"></div>
+<script src="assets/js/locations.js"></script>
+<script src="assets/js/site.js"></script>
+
+</body>
+</html>

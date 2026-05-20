@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data — Safe Zone System</title>
+  <meta name="description" content="Mental Health Safe Zone System — WebGIS Smart City berbasis kesehatan mental dan geospasial.">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  
+</head>
+<body>
+<header class="site-header">
+  <div class="container-wide nav">
+    <a class="brand" href="index.html" aria-label="Mental Health Safe Zone Home">
+      <span class="brand-mark"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M31.8 7.2c9.2 0 16.7 7.5 16.7 16.7 0 12.3-16.7 32.8-16.7 32.8S15.1 36.2 15.1 23.9c0-9.2 7.5-16.7 16.7-16.7Z" fill="white"/><path d="M24 24.5c3.2-6.5 13.4-6.5 16.5 0 2.9 6-1.7 12.9-8.3 12.9S21.1 30.5 24 24.5Z" fill="#07070a"/></svg></span>
+      <span>Safe Zone<br>System</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="map.html">WebGIS</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="data.html">Data</a>
+      <a href="methodology.html">Metode</a>
+      <a href="resources.html">Resources</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn small dark keep" href="map.html">Launch Map</a>
+      <button class="mobile-menu" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="page-hero"><div class="container page-title"><span class="breadcrumb">Open Spatial Data</span><h1>Dataset lokasi, atribut, dan validasi.</h1><p>Halaman ini menampilkan data titik yang digunakan oleh WebGIS. Format tersedia dalam CSV dan GeoJSON agar mudah dipakai di QGIS, ArcGIS, atau dashboard lain.</p></div></section>
+  <section class="section tight"><div class="container">
+    <div class="table-tools"><div style="display:flex;gap:10px;flex-wrap:wrap"><input class="input" id="dataSearch" style="width:280px" placeholder="Cari data..."><select class="select" id="dataCategory" style="width:220px"><option value="">Semua kategori</option><option value="rth">RTH</option><option value="safe_space">Safe Space</option><option value="counseling">Konseling</option><option value="health">Faskes</option><option value="community">Komunitas</option><option value="stress_zone">Zona Stres</option><option value="transit">Transit</option></select><select class="select" id="dataValidation" style="width:230px"><option value="">Semua status data</option><option value="slide">Dari slide</option><option value="placeholder">Placeholder</option><option value="needs-check">Need check</option></select></div><div style="display:flex;gap:10px"><button class="btn small dark" id="downloadCSV">Download CSV</button><button class="btn small color" id="downloadGeoJSON">Download GeoJSON</button></div></div>
+    <p class="muted"><strong id="dataCount">0</strong> data tampil.</p>
+    <div class="table-card"><table class="data-table"><thead><tr><th>Nama</th><th>Kategori</th><th>Koordinat</th><th>Kelurahan</th><th>Recovery</th><th>Stress</th><th>Akses</th><th>Status data</th></tr></thead><tbody id="dataRows"></tbody></table></div>
+  </div></section>
+  <section class="section tight"><div class="container"><div class="section-head"><div><span class="eyebrow">Data schema</span><h2>Struktur atribut yang dipakai.</h2></div><p>Skema ini membantu tim menjelaskan data di presentasi dan memudahkan pengembangan WebGIS berikutnya.</p></div><div class="schema-grid">
+    <div class="schema-item"><code>category</code><p>Kategori layer: RTH, safe space, konseling, faskes, komunitas, zona stres, dan transit.</p></div>
+    <div class="schema-item"><code>recoveryIndex</code><p>Skor 0–100 untuk membaca potensi lokasi sebagai ruang pemulihan emosi.</p></div>
+    <div class="schema-item"><code>stressScore</code><p>Skor 0–100 untuk membaca tingkat tekanan ruang berdasarkan kepadatan dan risiko.</p></div>
+    <div class="schema-item"><code>accessibility</code><p>Skor akses menuju lokasi berdasarkan keterjangkauan, konektivitas, dan kemudahan ditemukan.</p></div>
+    <div class="schema-item"><code>validation</code><p>Status data: dari slide, perlu pengecekan, atau placeholder prototype.</p></div>
+    <div class="schema-item"><code>tags</code><p>Kata kunci yang membantu search, filter, dan klasifikasi lokasi di WebGIS.</p></div>
+  </div></div></section>
+</main>
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>Mental Health Safe Zone System</h3>
+      <p>Prototype WebGIS untuk memetakan zona stres, ruang pemulihan emosi, fasilitas konseling, ruang terbuka hijau, dan layer pendukung Smart City berbasis kesehatan mental.</p>
+    </div>
+    <div><h3>Explore</h3><a href="map.html">Interactive Map</a><a href="dashboard.html">Dashboard</a><a href="data.html">Dataset</a></div>
+    <div><h3>Project</h3><a href="methodology.html">Metodologi</a><a href="resources.html">Mental Health Resources</a><a href="about.html">Tentang Tim</a></div>
+    <div><h3>Disclaimer</h3><p>Website ini adalah prototype akademik. Data perlu validasi lapangan sebelum digunakan sebagai layanan publik riil.</p></div>
+  </div>
+  <div class="container footer-bottom"><span>© 2026 Safe Zone System Prototype</span><span>Built for GitHub Pages • Leaflet • Chart.js</span></div>
+</footer><div class="noise"></div>
+<script src="assets/js/locations.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/data-table.js"></script>
+</body>
+</html>
